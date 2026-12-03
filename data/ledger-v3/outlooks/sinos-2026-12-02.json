@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1796256000,\"models\":{\"ecmwf_ifs025\":{\"caraa\":[38,0,0,109,96],\"gramado\":[78,1,0,140,49],\"novo-hamburgo\":[12,0,0,197,50],\"rolante\":[38,0,0,109,96],\"taquara\":[26,0,0,184,82]},\"gfs_global\":{\"caraa\":[6,0,0,0,99],\"gramado\":[29,0,0,0,68],\"novo-hamburgo\":[8,0,0,0,58],\"rolante\":[8,0,0,0,71],\"taquara\":[7,0,0,0,62]},\"icon_global\":{\"caraa\":[3,0,0,0,40],\"gramado\":[1,0,0,0,166],\"novo-hamburgo\":[3,0,0,0,21],\"rolante\":[5,0,0,0,67],\"taquara\":[15,0,0,0,107]}},\"region\":\"sinos\",\"rule_sha256\":\"3d5dda09a1896ad7f8c56c80519018604d3ac07084f0cabe99271cad445db690\",\"run\":\"2026-12-02T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-03\",\"2026-12-07\"]}",
+  "content_sha256": "2a78b558127cf06cc7b3994c919c75c01f27083e1be9aae9b43d947c172faf8a",
+  "index": 947,
+  "issued_at": 1796256000,
+  "region": "sinos"
+}
