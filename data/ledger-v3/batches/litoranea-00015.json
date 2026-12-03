@@ -1,0 +1,4020 @@
+{
+  "batch_id": 15,
+  "day": "2026-12-02",
+  "leaf_count": 348,
+  "merkle_root": "a4a45ea26b1dae526e7a0a9b2bfde49348f01ef8fe1167d755faa41f6eb3ba68",
+  "quality": {
+    "dissents": [
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796169600,
+        "value_milli": 14600
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796173200,
+        "value_milli": 14600
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796176800,
+        "value_milli": 14600
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796180400,
+        "value_milli": 14610
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796184000,
+        "value_milli": 14610
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796187600,
+        "value_milli": 14610
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796191200,
+        "value_milli": 14610
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88370010",
+        "ts_utc": 1796252400,
+        "value_milli": 14610
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796169600,
+        "value_milli": 1740
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796173200,
+        "value_milli": 1730
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796176800,
+        "value_milli": 1630
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796180400,
+        "value_milli": 1630
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796184000,
+        "value_milli": 1590
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796187600,
+        "value_milli": 1530
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796191200,
+        "value_milli": 1590
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88406000",
+        "ts_utc": 1796252400,
+        "value_milli": 2320
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796169600,
+        "value_milli": 40170
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796173200,
+        "value_milli": 40180
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796176800,
+        "value_milli": 40180
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796180400,
+        "value_milli": 40190
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796184000,
+        "value_milli": 40200
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796187600,
+        "value_milli": 40240
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796191200,
+        "value_milli": 40310
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88549001",
+        "ts_utc": 1796252400,
+        "value_milli": 40300
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796169600,
+        "value_milli": 37390
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796173200,
+        "value_milli": 37390
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796184000,
+        "value_milli": 37390
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796187600,
+        "value_milli": 37390
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796191200,
+        "value_milli": 37390
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88579700",
+        "ts_utc": 1796252400,
+        "value_milli": 37380
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796169600,
+        "value_milli": 1920
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796173200,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796176800,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796180400,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796184000,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796187600,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796191200,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796194800,
+        "value_milli": 1940
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796198400,
+        "value_milli": 1930
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796202000,
+        "value_milli": 1940
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640950",
+        "ts_utc": 1796205600,
+        "value_milli": 1940
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796169600,
+        "value_milli": 12710
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796173200,
+        "value_milli": 12740
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796176800,
+        "value_milli": 12750
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796180400,
+        "value_milli": 12750
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796184000,
+        "value_milli": 12750
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796187600,
+        "value_milli": 12740
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796191200,
+        "value_milli": 12750
+      },
+      {
+        "median_milli": null,
+        "member": "GS3uQUPgfCDXqtbpD6vPyNpQgRcDUFj1fhF4wYGk9ist",
+        "node": 0,
+        "station_id": "ANA-88640951",
+        "ts_utc": 1796252400,
+        "value_milli": 12800
+      }
+    ],
+    "stations": [
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 1,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 1,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "GLOFAS-MAQUINE"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-84991100"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7665527343749998,
+        "station_id": "ANA-84991510"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87308300"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87309020"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666313171386718,
+        "station_id": "ANA-87317021"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 0.9997365315755207,
+        "station_id": "ANA-87317030"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7557006835937499,
+        "station_id": "ANA-87317036"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "ANA-87333000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87420600"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87510018"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666524251302083,
+        "station_id": "ANA-87525000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7520833333333332,
+        "station_id": "ANA-87539990"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87580001"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7591453552246092,
+        "station_id": "ANA-87660010"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "ANA-87785000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "ANA-87790000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "ANA-87795000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87849000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7559906005859375,
+        "station_id": "ANA-87864950"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 1.0,
+        "station_id": "ANA-87905000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87905010"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.125,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.16666666666666663,
+        "present": 3,
+        "raw": 0.30416666666666664,
+        "score": 0.6520833333333333,
+        "station_id": "ANA-87920500"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87920600"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7665242513020832,
+        "station_id": "ANA-87920990"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87929995"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-87953000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7665527343749998,
+        "station_id": "ANA-87979800"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-88045010"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 1.0,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 24,
+        "raw": 0.9999999999999999,
+        "score": 0.9995442708333333,
+        "station_id": "ANA-88260000"
+      },
+      {
+        "agreement": 1.0,
+        "availability": 0.3333333333333333,
+        "degraded": null,
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 1.0,
+        "present": 8,
+        "raw": 0.5333333333333333,
+        "score": 0.7666666666666666,
+        "station_id": "ANA-88300040"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.578125,
+        "station_id": "ANA-88370010"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.5853027343749999,
+        "station_id": "ANA-88406000"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.5708048502604167,
+        "station_id": "ANA-88549001"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.5666193644205728,
+        "station_id": "ANA-88579700"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.585413106282552,
+        "station_id": "ANA-88640950"
+      },
+      {
+        "agreement": 0.6666666666666667,
+        "availability": 0.0,
+        "degraded": "disagreement",
+        "expected": 24,
+        "flag_rate": 0.0,
+        "flags": [],
+        "freshness": 0.04166666666666663,
+        "present": 0,
+        "raw": 0.17083333333333334,
+        "score": 0.5853001912434894,
+        "station_id": "ANA-88640951"
+      }
+    ]
+  },
+  "readings": [
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "deb5d10bd7b5973a6f6748474969e4fec91b5cb192b9d6437fae3468a30bdc7d",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796169600,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "daf826332dd92aadc5aaebc3002d61a21ea88f5b7c89a902bb7a7892b44576d0",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796173200,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "39bf9e0a6682a955c922bdeb624bde99c907b3aefa9948277e54f4e558e2cfd9",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796176800,
+      "value_milli": 21710,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "6e8240ad5e1b8aa3943aada999a2270fb632021510d6e5b7f1a9bde2f51d7d88",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796180400,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "68f55ef9b511c49d5ed64cf7565dc01844ebfe74f54fff60b226463d9024232d",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796184000,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "b53f3c81509b4b8120ed9e5592549dd36da163a54eb705bd8c590517e13ff02b",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796187600,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "bbc0a89297ed6fcc2cd5dfb20e6a9852b4e4fea221a7d3289e9145deb0795f2b",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796191200,
+      "value_milli": 21720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991100-regua",
+      "raw_payload_sha256": "660a887670e12800c4d3694f9f5c487d16318101081a7571561e7db7324fd84d",
+      "source": "ana",
+      "station_id": "ANA-84991100",
+      "ts_utc": 1796252400,
+      "value_milli": 21710,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "ac4212e658be5fe5a1a0df944d511e167368b62349f250341c7260450235077d",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796169600,
+      "value_milli": -50,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "a57bfb4372cc7954e61c7aa7d9a0a630ecdadd09059eee7d20e139325356576f",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796173200,
+      "value_milli": -30,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "e13c5807a93c44ba26f2b21ed0acbf65a2c5aa0ce4fde4633d19447e4845ccb8",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796176800,
+      "value_milli": -40,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "1c523ddb8f5e566f7d082b6d9909a1dfec5aff2e0578aa055d88db159e60e516",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796180400,
+      "value_milli": -10,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "41de6111e51f89471f7b6d3681a5e76c07f14084166184bcf453ff43f93dbfeb",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796184000,
+      "value_milli": -110,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "8eede30181ea7387c5d1356ae75f4e26f5a0dcf93e1b345cea7391df04a845ba",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796187600,
+      "value_milli": -150,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "ec79b6908d57852df56d82476f728d93bcf806a8b5756df52c850aba10666117",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796191200,
+      "value_milli": -120,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-84991510-regua",
+      "raw_payload_sha256": "f194e805b1d2959d3578a0e79a09d6c5b08fa18132cff7ff25838d8d52a7f357",
+      "source": "ana",
+      "station_id": "ANA-84991510",
+      "ts_utc": 1796252400,
+      "value_milli": 490,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "fe77328936dbdd8664f67f2fa7ff47c38b8a09d1454eec580ea07f2b965235d1",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796169600,
+      "value_milli": 64980,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "fc040fed70318b72451ebeb6b7d50172dc15bbed782bb4e2fa4621c29fccf1b7",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796173200,
+      "value_milli": 65000,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "8773e179acb72db6a3f3199f8d47c24365e10916a9be868fc13e27a2e3fbcecb",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796176800,
+      "value_milli": 64990,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "5f27562857be4b83384bea40f46c6c462e801dffdfd70a41e907228bc29c09a4",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796180400,
+      "value_milli": 65060,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "22b26e919582276b49d3d4676f2c12f30c56f25e49e9edfa33e1d72cc51cf691",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796184000,
+      "value_milli": 65100,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "82c938abe4bed9e6b0ffc0b98b20f41baf8df7fe33124528bd1283f4a1cc69b2",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796187600,
+      "value_milli": 65070,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "0341ac4b98fecc11e1515741e27705227426eeb2e1d1cab40289064eeacf2bee",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796191200,
+      "value_milli": 65060,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87308300-regua",
+      "raw_payload_sha256": "895198fdf5c3fa2676780f9af6181a9696920970653f4e7e9870039d34f9cbb9",
+      "source": "ana",
+      "station_id": "ANA-87308300",
+      "ts_utc": 1796252400,
+      "value_milli": 64940,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "2103e826e1e57f33894b6868f3575efe7d2ad3aedd5b86662032b54659c34cb6",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796169600,
+      "value_milli": 16350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "1461adac0d0ab3fb250b1478496c4ce95d7906ca5199841b884cab9b0062c2a9",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796173200,
+      "value_milli": 16350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "8a940ebebb581d4a90a1289c093c0eb54b1b8dbef99a933c9907524fae40c726",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796176800,
+      "value_milli": 16350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "7f7c7387df9d379600295e142b174248d6460a2f76f29a288d8abb8c983aef19",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796180400,
+      "value_milli": 16350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "2182b14d6173e140ff011740aac0c6cafd7ff5b3c635a44ad29d58349c184df9",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796184000,
+      "value_milli": 16350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "341409747c5e95c926fc5e35e7a84d56913008ce93cb98168fb20643fad77af5",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796187600,
+      "value_milli": 16340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "484d6e6d7d5501928584b94c62576f7b1f80d804aa3601d6dccc409df3124abc",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796191200,
+      "value_milli": 16340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87309020-regua",
+      "raw_payload_sha256": "3999e58588c23fb44e7502daa864be286876eecc55a1b9aeb1ed174c59d83392",
+      "source": "ana",
+      "station_id": "ANA-87309020",
+      "ts_utc": 1796252400,
+      "value_milli": 16340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "b3d502c72ef8c8d0d70429133d51d122fc23408aff330c5dd8fee4461c2ce4ea",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796169600,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "e8ff035015bc96085b5b0e12de48dfa91321cdc5d893177035cf58097583ffbc",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796173200,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "5396c58305d125d41afcc1ac52c677ca9d3d3a3823899e41e3b183d47c7ebf13",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796176800,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "b1752a57e12b2dca105201a00ae041539ea7b0cfebe16e9475ca4e4ab3d4d4e6",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796180400,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "325438259e00f73f32c17063a3e3eeb5d3d28f74c08511058f646ea293747ca6",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796184000,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "6aa1b490f10b608bba6ec431de6fb5d600b4de1037800e4df958de780ddc8288",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796187600,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "90dd662572399faa5887b8cac9a88803afed9bd8ed9cf761cd0e2bb25a734c24",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796191200,
+      "value_milli": 52900,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317021-regua",
+      "raw_payload_sha256": "e8961e518065ba2f0213b30c48d8e314b8190d3b71761f8886702a175db5cdab",
+      "source": "ana",
+      "station_id": "ANA-87317021",
+      "ts_utc": 1796252400,
+      "value_milli": 52910,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "cdb7075b8ec13abb12fb6fae630b6c31a87a06a5f6710214e9dd5c83ac5f6539",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796169600,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "2ab3575378408889ca3b0789e46456413e8039397e762b5badea85ac80b57969",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796173200,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "cf6f2c084aaa6904c56c8ea03c58a8fde318e21bdaa5230f2d84ccc37be0048c",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796176800,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "26604edb1a8e8f8624b302772aa405648d9e62aa0a44537280445a08ef694a19",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796180400,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "e32833c25c7ecfdec41122e978f0104234b116c081df55b8a224f508092ea56d",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796184000,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "8a574bcaafec1b438cfa13d60d9ee44cccd60d4499bb25bd98d5afa657ad9b87",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796187600,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "234f6fa807fdbb9260928e5be7877f9b5ee3794c9d01c288f19b868410c5e9f2",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796191200,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "fb5485e7859adab7580b16cac80c68c068cc9863df633883afb11da988fdd166",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796194800,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "aa10fcba0e5a7519e0d147555563caeb04116361dc45393d1eae2c8b165e404a",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796198400,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "d7291660167c148e1908a8fb0cf99644a0bec38811c4fc899c4e4fd0e09c0ec0",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796202000,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "1e151fa787174f602d5c3ec09dfd3cdc5610a44f40ca0f1da00cafb39c1f8ea0",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796205600,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "11fb0467df1e64ec9abfd7229521076a513eac0ca7f369563f46b65db3733a48",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796209200,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "f0ec668033a33077764d36dd3fe7c81e1dc46a7b23f1af440f4fbd928d8d48bd",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796212800,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "a9692840ce55d2b27b63d5dd66f7929864bda5b55f1c0cb5a5a822a258aa8c45",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796216400,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "448de4a824f9e021db2b9ef6428eec7a7400c268be624385e0fbfc132a4df33f",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796220000,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "0028254e8a03ee5b01aca5eceaa0181bad592c23be3efe6e4e112cec25740dba",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796223600,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "80fadc517487447140cc0dccaade4c451c9337fdcf91775b19a3335e4957c0ef",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796227200,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "672f49b704038ecb757ca46f590028639ce8f44d2ee0d786054fad657931cc4d",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796230800,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "fc4806198f9118505794ea4d04e814e060f1dc1e54e2aa4b44f911efd6e44755",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796234400,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "0d533eb9301523eb86069a8ea7d0e92908192adb58f2fc9e7fb14522104ef4f0",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796238000,
+      "value_milli": 1340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "7645cc1c5e57726c78381f89c6ee4c783764a4236a784c5005c1421572f9755e",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796241600,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "d8eb9f15ab747fb64b274d3925d93ed2b5822317d7207144e48272e2ccec90dc",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796245200,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "dc63b6f2f54a40fafe89a24ecc6be37c7942eb1dfe961a005647ead290fb89ab",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796248800,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317030-regua",
+      "raw_payload_sha256": "7a93d67a06f8d32f36706abce21b3c8e9243fb2ea20f610a860c974a6de8904e",
+      "source": "ana",
+      "station_id": "ANA-87317030",
+      "ts_utc": 1796252400,
+      "value_milli": 1350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "bebcd84249dc10064d32e6aec4a378b0a43e0ff548532c7c9a8c24cc3f872fd6",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796169600,
+      "value_milli": 980,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "84d2deeaf69b2421c9dbda50e3142dd993b494d57343ae351a0df0428424278c",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796173200,
+      "value_milli": 990,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "6f85220363c8b367795a07fb108d88f2964c906104f5784d0713faadb75bb590",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796176800,
+      "value_milli": 960,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "d874c720faa2bfb4b869a44a152d1dce4acdef35a33f9f4ea426daed360aa542",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796180400,
+      "value_milli": 990,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "f40ed1870e5d55d6113d9dd69d3ffe96bbcb6bcfc076f83435622d3a16d99ebe",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796184000,
+      "value_milli": 980,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "fa459558bf1977fe89b09baedb3d023e701f66484f4fbdf422ab8618fc5e4765",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796187600,
+      "value_milli": 850,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "b178e9f6dff64a81448d425c816dcbeed9d68cb337cb088e3568c21015c1dc0f",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796191200,
+      "value_milli": 920,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87317036-regua",
+      "raw_payload_sha256": "e5783ffcff6e1dc47c143e3c150e8cf846085bbe2d9bc71620491dee8355b17c",
+      "source": "ana",
+      "station_id": "ANA-87317036",
+      "ts_utc": 1796252400,
+      "value_milli": 940,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "f4d30c01670c9bb74b1cf63675dc8da7f069870d2a6b4643175ac2c13ebd131d",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796169600,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "a5b749a469284f9badcf92457145a75d08c6a3df4b88e92abee8e348e89ede4a",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796173200,
+      "value_milli": 11190,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "dbfde98619855ab19a32c46c584f78e8ff855a2b1986bbe0281afebef390e3b9",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796176800,
+      "value_milli": 11260,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "6ba510b1d75f8b20b22c81184cac91b965ee5126d9acfd2e6125a6fe1781bd60",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796180400,
+      "value_milli": 11260,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "5ec04437c4507a49d914442d6c0d58d4b2189ab5392778f7129196f761f28c2d",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796184000,
+      "value_milli": 11230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "f36a4976064c9004671716c716c55de65d13913340a35bfdb5eacc0517fc69ba",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796187600,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "948788743301560e4935a3b9b023877b260dba64d8beddf6eec658a2705099cf",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796191200,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "ac7885855c1aed6e826dcb440160b7632dde80c8990ae9769bcc5aa9e29bf014",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796194800,
+      "value_milli": 11260,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "429101e4755d8bc043d433a839beb39a67f0b40580e4a49a8d9dcd6757e556fc",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796198400,
+      "value_milli": 11230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "27722fa1e78136a9ceac8fc4e828520e02474660acac371184de34f75b576ac2",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796202000,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "48370853aadfea18bce07b4537703152ac5c89800c168d872d500e220eee3c22",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796205600,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "0b0640a24b2d2163738b8ac3e8dff8bb0578b2934d0d3626db02f11b1fbb3f30",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796209200,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "e2ef22b1bb74842736baeaf3f331298ba19a8cfa7356066a6a436a4b6326e022",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796212800,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "b5888db1bee7dfc505ae924542577e53f699cb1b2d1d4c38641b6a38bd3536d2",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796216400,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "8f62b61f78736701eb25fbfb4ed8c0c17de74f8ba3a27e145c998c88a76accce",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796220000,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "dd771cf6dee273db90415008f8689a50dd51cdd304ee44137714d4a57d13587d",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796223600,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "923de8bbf330842aa4f4ff77de57f7d0c5dfa18699a4b6a1bcaa69d1c6eb0cdd",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796227200,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "ebc36530bf4e72819163177746a1d50c2eaebb9e607eb963d3d3615e17b0152e",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796230800,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "68b2a632d741019919cfae81da0ce9c55da8e5a7cbc4bde2f018e6d56e2dc960",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796234400,
+      "value_milli": 11240,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "2d6e0736f5adb3e46ed8589d10cef9434810ea9b74bc8ecea2a11885941181cc",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796238000,
+      "value_milli": 11230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "040f9730b6f56cd3c1d768756bebf3bf3ac180aedd74dc2ee467f634e6dc5dfd",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796241600,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "d382799eed0ad8a76b2c99036efd9b5feaa238de0d10fcd6b74ce420afeaf5de",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796245200,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "138701666ba01644a774a9e10089d173af07fe252ee4c5a7201bc8c0bad552c1",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796248800,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87333000-regua",
+      "raw_payload_sha256": "dcfee3de8dbb5420adbc2dca319c1b9b54b96902733e04e8d573464b56d14bf1",
+      "source": "ana",
+      "station_id": "ANA-87333000",
+      "ts_utc": 1796252400,
+      "value_milli": 11250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "4f3bd5c150d44897ee3d2849eb8189280232252f9a89a256eb98542871bf76b2",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796169600,
+      "value_milli": 420,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "fcb12476af7751ddf62a84ca31939f0c9efe7a6062801853b40154671c33858b",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796173200,
+      "value_milli": 500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "d5be1fd2c626cf3420fffa4ef63129c3e24f361dbac3e3e913b00d7fd264dd50",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796176800,
+      "value_milli": 410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "1dfb6a7925b87a46d61fc5f9d06dcd73585b3004963edb7ebc061f5f9264d028",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796180400,
+      "value_milli": 430,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "31874d69c865981e1ca6d417e26d88c007bcad3dcbeb8601b09668bf81b0afea",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796184000,
+      "value_milli": 460,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "c3482fa7f9594a584690be38311ba5bba7950bb2416157ed04d8e08000eda2d8",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796187600,
+      "value_milli": 500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "4e614394be3af835dd629c41f6c178a06a1986fe67ecd6b5456278aa03802aef",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796191200,
+      "value_milli": 510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87420600-regua",
+      "raw_payload_sha256": "e5c62bcdea76fed4d67d562a4f31797351c444c6ad9eb6606dae2e728f418758",
+      "source": "ana",
+      "station_id": "ANA-87420600",
+      "ts_utc": 1796252400,
+      "value_milli": 540,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "6a1530ef96697522fd810528b0f16a550810184fc08f4c973416586fd6eeceac",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796169600,
+      "value_milli": 0,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "fe50f0437867628183d51bbc4e15d785fef75fb54adb631a496cbd55eda3cac6",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796173200,
+      "value_milli": 10,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "121f27351d7e59aafb4d69365945b1f7d500528d086584aaee971a6fc10ed586",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796176800,
+      "value_milli": 80,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "17ad18bdf1e771a59d5f06b19210d6dfedb029fb39d8810c56a0f7d794c4f63f",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796180400,
+      "value_milli": 110,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "13583bd99de804655eefbf417cb8fba568f1f620e2ca41f42cb27996465c6db3",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796184000,
+      "value_milli": 120,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "7eeae4ef463d722bd79aabf244c2c20719cc8207dd21395c3bb4ae3b6cdea6b7",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796187600,
+      "value_milli": 120,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "043b0b72d676e8c4918dc88a2458080ee26fb505fadc56feda74d5661222a611",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796191200,
+      "value_milli": 140,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87510018-regua",
+      "raw_payload_sha256": "3d77f018c063e825b72cca243ba7ea89b3f89deba609a93096234ebf75d389d3",
+      "source": "ana",
+      "station_id": "ANA-87510018",
+      "ts_utc": 1796252400,
+      "value_milli": 860,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "d3416c0a3f3dee2ab32f72e9a4ce0e5c0a2dcc2ee5416be07d7ea4520804a557",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796169600,
+      "value_milli": 76620,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "e5aceebc925f26bf9b10552fd2e81835444333363e9cdd89d3ead020f7dd7828",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796173200,
+      "value_milli": 76630,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "51f1c56d2217681de34eb00fdeb8f8e77727cc86df257cf7a6bda681ea77562c",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796176800,
+      "value_milli": 76640,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "8c3c64c4d3cce76c16d3c09bd8a961ba63aafc0823862e0b3ae4c0488a0e1f1a",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796180400,
+      "value_milli": 76640,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "7d43b97b97bebc2e095d45cf89e9b417d222f49135e825e7f90f9d98c01f6fab",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796184000,
+      "value_milli": 76640,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "09f68b34343dc7b946bb6c58b925c50d4ac36482ec761bdcd3cf6461089c26c3",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796187600,
+      "value_milli": 76660,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "00af95084d180073e52045af1d423dbc1f256f0671de596d84a4134d9c718291",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796191200,
+      "value_milli": 76670,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87525000-regua",
+      "raw_payload_sha256": "3e4425f60e2f2a7afc9ebc7e757fa8908fdd2e0131c152a102b5bfc2619febe6",
+      "source": "ana",
+      "station_id": "ANA-87525000",
+      "ts_utc": 1796252400,
+      "value_milli": 76640,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "ce2f7b1253905f3c55a71ae307cb38ea73d94fc6e13209f63974c0c1639c2700",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796169600,
+      "value_milli": 270,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "cae32bcf7225b63940fb8f394da99f9bb95b4e1d7bd1d1499da2b156c7e36a9e",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796173200,
+      "value_milli": 290,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "dbc22f390ec620c734968295c6c87cc0eb5b9ac77e837267170035242e2138c4",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796176800,
+      "value_milli": 340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "385a8ab2015b215c675257da6095693cdbe263359344aa2943b6d2f318b342a0",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796180400,
+      "value_milli": 250,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "dc186ce77c3b5da910f7408fcdb2e2d202993bf93c2541956e6ad3406c451c0a",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796184000,
+      "value_milli": 210,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "50a6d3ebc97eb7df894d7f3b57713bea37c9007376bb0cfbc7d3b6d7e382b864",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796187600,
+      "value_milli": 340,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "b7faf09c59431295144a47a9f7baed2e0634f37eb2eb8d4a96a253b0067668d5",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796191200,
+      "value_milli": 350,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87539990-regua",
+      "raw_payload_sha256": "df3bb66f50ef4b34dd26ecce11ea9c7cb18021068c053f0b17ac83ae3e8cb77e",
+      "source": "ana",
+      "station_id": "ANA-87539990",
+      "ts_utc": 1796252400,
+      "value_milli": 440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "f91bcfc60a3083c154fe46bf7ac9bef31e530e3713dbb8ace94d991b5df21e1d",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796169600,
+      "value_milli": 266720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "2f56f2fd642281bd8329da58153690844120241ba787eb5c0ac7ff188b37a1b7",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796173200,
+      "value_milli": 266720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "fdaa05a87ca6336092610e39d87954d7c184be47ff6f755d3025727d94ce23c6",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796176800,
+      "value_milli": 266720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "8722c45521783e7479c9e1fb4272b41f7d2aa708820bd3c249a9d4fcc96c560b",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796180400,
+      "value_milli": 266720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "d9809a8b58b2ff1a9393eba4e0969019067a0b10c57ba90ada848b7b28a1ed3f",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796184000,
+      "value_milli": 266720,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "590605fc12054623913eeb8446d7f25b04caea8743c83d7f3b9fb4560662959b",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796187600,
+      "value_milli": 266730,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "29eaf9993b895d1d9f861bbd01165bce26f533488d5f182ab159afe4390c605c",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796191200,
+      "value_milli": 266730,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87580001-regua",
+      "raw_payload_sha256": "6ce8a057174481f4dd38f84303f13b6e75367c2ed89cf2266df7006fb4582d3d",
+      "source": "ana",
+      "station_id": "ANA-87580001",
+      "ts_utc": 1796252400,
+      "value_milli": 266740,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "67f16b261328a6c164eae74c4997e08612bb9ab393406883834b5fe90dbf78d2",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796169600,
+      "value_milli": 79020,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "7cc2b975dd17db97433e7da47b93e05d98f6da1b344051edf5557c006577593c",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796173200,
+      "value_milli": 79030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "2571c69bc162029a93502d3220dab114294f5dd34ba329afd5e736f511056e77",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796176800,
+      "value_milli": 78980,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "57bfad33f52829dd884a977f5bc682a2c59c7e9436d94718f1df8d09ec4a1158",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796180400,
+      "value_milli": 79030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "5ff8eb62844ca78b0afb4b535705f2b4c99f09dd3bfb7322a98b66446ce5f82d",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796184000,
+      "value_milli": 79030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "d01a6184c3230cd877b0cb0e0a806005592e9c0a8b7d45fd1486f6b9170217bc",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796187600,
+      "value_milli": 79030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "8b29cf4b197a078c5cc002e1672716d58d10518174eab506973c19e88018cbcd",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796191200,
+      "value_milli": 79030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87660010-regua",
+      "raw_payload_sha256": "b95d607318071427f4fcdac584290dde4049910c806bfb4861e15184e6dd2234",
+      "source": "ana",
+      "station_id": "ANA-87660010",
+      "ts_utc": 1796252400,
+      "value_milli": 78980,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "5f046fc2cb9f0e4058f4be219d434a7d9f1f235d5449bd4fcfdcf3c321a31c3e",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796169600,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "80653b02363f0096701a43175e3f2ef67cc767b89f68401d23954f4151240245",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796173200,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "e355880ac2cd619001be73d6770448669360f4e375ed42b3d7b5b4c209f9a6c7",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796176800,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "c65f0de1180f8479b7efa99c39c76e0bff06f6ae822e7b7d7dd494d4df6f5367",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796180400,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "6e75b12f725a29f7b21753af1dec3c4440b66b88136d654310caaec6f6df67bc",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796184000,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "cd83bd7d3f3ddd01071ba8338de245b0521453f1d684efabbe7480c1ad00fc29",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796187600,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "3dffe0500fca92d1e09de8f8ae1bad87f61e684b20feadce17cdf092e1bfe3ca",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796191200,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "974195a7b4571d551080e6bde7cbba041fabaae6a212829559185df8d7fc4a93",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796194800,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "c37ad59321f6fd11fde5635ea5ec5117c6b0a3517b8885371af968a1e1d59c14",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796198400,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "c2c21990087919e0e31bfab2f8584ad94a927ea9bfe8d2e03286bf73d4cc2a8a",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796202000,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "03626166d3c8485e761e0c3939689b1c113c8f5d632f19c665298fa215cc32c4",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796205600,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "7676c5a6a2613c48bcad66e47821cf6dfd79beb16f09c92a2f6729407b50e9fa",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796209200,
+      "value_milli": 1668,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "377083a12197095e17a45178e099d4c07c9f38536afc9578c2936dc872ee7fef",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796212800,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "c63818d5234143b8af01eedc53adbf640092eee464a6f7d13a0d8f12f4c6ae3a",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796216400,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "599ee2d04d369bcee1b7e26d0fbf7a890e7148c06709a1d6f8428fb7b27adbbd",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796220000,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "2ce0e356abde4f70f95c1d9fd1950c1303f6e9eaea268f80c55a002acba91162",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796223600,
+      "value_milli": 1674,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "a67e18ad968ff75eca41a143df7abbf64d534973e047a1eb9fa3218fa0126e40",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796227200,
+      "value_milli": 1680,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "4d6a716531ff2115abdbd78fb462c3ef612b51f2dfbe16d5a48adeaed7e8dab8",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796230800,
+      "value_milli": 1680,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "ea75904f07085558e00bafeeec0b1ae481a1f3aeb266ecbef8fe1bf6edf82118",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796234400,
+      "value_milli": 1686,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "25465c1214cfed35e0aaa8d8035c24db55428601f8dc81a354cf4ef6764abd53",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796238000,
+      "value_milli": 1693,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "fc311af707649e884c8d48f241bc554b0ee86cecb04d23037f84892b2225a8a9",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796241600,
+      "value_milli": 1699,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "972065cb77b84e2cc12471187d0b3fc66587d61092bcba4ebebacbe35649b028",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796245200,
+      "value_milli": 1705,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "0b587b43d0b405b402a967b0a9ba728ce1f27f5b4f305987714a3b998a7e171e",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796248800,
+      "value_milli": 1711,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87785000-regua",
+      "raw_payload_sha256": "5ee94e323f902bc5b0e5de526a447bb7e80e65ee3dd69e597fe118d2e048ec59",
+      "source": "ana",
+      "station_id": "ANA-87785000",
+      "ts_utc": 1796252400,
+      "value_milli": 1718,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "142f4bf81c5688afa3917e345c33acd25a48109c5c6a56224a42e16d05a2997a",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796169600,
+      "value_milli": 233235,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "f6c5d0b1082aa0d8545f8b5c4aa4d8169b49eb33f866cfbd0a6e624619a10934",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796173200,
+      "value_milli": 233598,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "38545b599c2c04f592a0a6e019e2c26478e277d3c07100d7e1e48a864629efbb",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796176800,
+      "value_milli": 233248,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "a53161b94b543d5fd0c0e4533ba5f37de02209c15fa2af5c7bf2ee45863bdd93",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796180400,
+      "value_milli": 232773,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "092a4f5610ca8595427802bc132c77c1d4a3c987f25001fe1f083b849b266f68",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796184000,
+      "value_milli": 232273,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "a13d370d4e80f6a997d170272fc18e7b993c8ccd157102bfbc8167d45fe28f4b",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796187600,
+      "value_milli": 232598,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "6cec48826de04a6ee0b6a611ef70d7e4e0dcbe140454b363e47061deaff4ecaf",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796191200,
+      "value_milli": 232985,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "86793787be9616d17e94af4aa67a0becec37988b08cc2adb4de0969b0fb93a21",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796194800,
+      "value_milli": 233385,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "938359144b6ae2cd6b99203748176c41907cc9b465097d605a79dcf4c2b6869b",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796198400,
+      "value_milli": 233360,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "1a72a0b367b5b7329a25914f9d80aacdf60fd85d1909aa1bfb8d007793f6007f",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796202000,
+      "value_milli": 232910,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "c4655807e3136a1287cebe60545dbf1697842018d574862896ef38e76500bab4",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796205600,
+      "value_milli": 232423,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "ec198d90ff2c89b8095984b26f89563c6d293abfd97a5a1177fb599b3cd74eb1",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796209200,
+      "value_milli": 232473,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "cd6f7c987c3ef19e36de57557b6cc9fa813980e680f3e0168bcad0bb3fced65f",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796212800,
+      "value_milli": 232898,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "24790c16e1696221bcb8ed11e902e67391181a3fc24a1e6c305dbe594f17afb1",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796216400,
+      "value_milli": 233260,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "8df3f14d366851df9c86e89c6cadc090a664c997c8a90b765c71bd0f7d5f46f8",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796220000,
+      "value_milli": 233635,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "08a7bcdc47f7fe33895f0c201d9e1b9aa6b9a17753bf4384d8663edeb03abd4d",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796223600,
+      "value_milli": 233398,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "757a54e7cc4dccc37239c0337bc03236d4a79ebf9b7b9648edeafe723cfd4acd",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796227200,
+      "value_milli": 232898,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "e9c498aca5aa94a5a0db3f6b22c5badba65d62cb40a5d9feb1bd61694a885e1a",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796230800,
+      "value_milli": 232485,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "82a71a2fddc17bb8358a4152ce419ed69eb55913f1873cc913201fbb97188c3a",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796234400,
+      "value_milli": 232360,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "cd98073662ea0d487ee67a32a46a24e44085aed192e59a901f9d60790d5223f3",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796238000,
+      "value_milli": 232798,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "3cdbca34efc46e354bff237964d7f564de1e90e7e76d85465dc548a3bea100d7",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796241600,
+      "value_milli": 233210,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "586859e8599631e1a1f15d0b60423ba136afa48a6fc5480d2035b0f18a24d1dd",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796245200,
+      "value_milli": 233635,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "9f43316bf56a2f30189131748a52fdd0290ed9aa08a54888ae2053669872f826",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796248800,
+      "value_milli": 233410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87790000-regua",
+      "raw_payload_sha256": "62f6c801d898d811552b6ffbaaf9a61e305a62b8c370137bafe04e540527d322",
+      "source": "ana",
+      "station_id": "ANA-87790000",
+      "ts_utc": 1796252400,
+      "value_milli": 233048,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "1cb77c5de4c2dc7bd2c397540b28e3c1498870f07ef3742f00fa25e5e719206a",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796169600,
+      "value_milli": 363,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "42c0311535b55e406f319f24e0df0964927bc4a49cc0e4c99e2139e1db10d9cb",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796173200,
+      "value_milli": 369,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "4d9af4a714fe4049fce5c7af44d14662cb26ead6f44000848a2c49fed0c74a45",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796176800,
+      "value_milli": 556,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "dd3cf0c17523b30b113338af7d5aa92211b0cae60cb474491deb1f2099042cfa",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796180400,
+      "value_milli": 556,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "2a9c9f34837d993d1b7f25efeed4710a0258035f7b2b19239d521fd6e6fa3b02",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796184000,
+      "value_milli": 556,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "396ce4edf67fcbe7c5461552bf143a5a5055ffc2d76c7c55f46f053f4764eb0d",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796187600,
+      "value_milli": 375,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "946a12242a1f35671ec433b741dbfb31880e1c62b835996c3adee2a984afcf1f",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796191200,
+      "value_milli": 363,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "c7ee47f3c7cea65cbe8f4201a9d44a31ed7419249dcbc956e11ff579c3d937d6",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796194800,
+      "value_milli": 363,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "404d893a0e238104369d7c1652ca3440846beada1b7f9d9b1f7fec6c36724495",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796198400,
+      "value_milli": 531,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "200e228b70604b1f54fbc79e6b86c2f2d6b51caea073f8215d9d8ee1af4b897b",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796202000,
+      "value_milli": 544,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "38cd953bb58b2d8f218fec526c07e5728a4222d646c3927da2f0dd991669b408",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796205600,
+      "value_milli": 544,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "8128da807800ba028b12c001252ab01f7a0b0101521461a598bf58b4def2cbc2",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796209200,
+      "value_milli": 381,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "c5c36213cb7cfe5c3fbefd0b94d2b05c75af35f40608820d882be517789f409d",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796212800,
+      "value_milli": 369,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "456a6c4dc01907d792b62898ab4ac3608aebc85c16779d5419a56a9cf3dd3e27",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796216400,
+      "value_milli": 356,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "4d8e05c70fa6c8ee304358eef6ca5018114be9edc0b6930d62e34eb8fb957e44",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796220000,
+      "value_milli": 363,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "248053b44f1b7879b87cd32c667ea190674c06f64b73fe80bd7bf106644178e4",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796223600,
+      "value_milli": 544,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "07ef882217e3cbfcc19dff8baee75df5f0af2e71b23345ee9141f34b9c931365",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796227200,
+      "value_milli": 544,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "52f4479c5f1bb4bfcbcd898052a0e870d7a99a7e83e48b23b93ca7e87fb3aaf6",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796230800,
+      "value_milli": 544,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "8de864b6c26698d17573f9c8e1ffca49b4b5876b84bad50e5e811422e48a4a84",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796234400,
+      "value_milli": 419,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "2abc80d4e01020aea353403fc73b9fe35f5f7498b1547c8c8d4f8e52b8c1261e",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796238000,
+      "value_milli": 369,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "70290aeb2afb833ce7108a92b6ecb9756ecb0a3c1c9b6f0a9e57e3106d220c9b",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796241600,
+      "value_milli": 375,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "299bb88c3fbc090fc2b6855dd2de6f6c3cb6775057b0445a57d57027bd62f845",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796245200,
+      "value_milli": 363,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "0aa23114af31e524166187e9829dc6cff9e348f2c557faed3df721d4fcbedd54",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796248800,
+      "value_milli": 556,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87795000-regua",
+      "raw_payload_sha256": "192777f581763520e669f67f680a12eae22459c1bbd89782fa57af13644eae0f",
+      "source": "ana",
+      "station_id": "ANA-87795000",
+      "ts_utc": 1796252400,
+      "value_milli": 556,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "154d3e83b746bcd80af7e80d6f28deffdca0505b342c1a9dc1b0e3001d90e72c",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796169600,
+      "value_milli": 27520,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "d6cb5b42f0b218ee4e2a80900f807ed4f3b42624a4b00b0212cb9f5ffadad5e6",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796173200,
+      "value_milli": 27520,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "63adc66a49ad6987fb71e3ddd536c0a08aa4c9e4688dec299702b9e876ceb069",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796176800,
+      "value_milli": 27520,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "53946d76d0f548309968ab463d8198bc78f2c2223da0bb3d1fc4c87c8c269ac6",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796180400,
+      "value_milli": 27510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "680073c7de933997edc9aa64046c1c28ce34354b548d6169c74b0de8726bc273",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796184000,
+      "value_milli": 27510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "fc8506d78aebb9a369b6cbc954e89e8bbf92090976ab24dd0df3147cf09eceed",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796187600,
+      "value_milli": 27510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "d913e0e465043cda470fa843d2393fde1cc44a429b475f29558881b20a83fdbf",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796191200,
+      "value_milli": 27510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87849000-regua",
+      "raw_payload_sha256": "501756d6b5812f1624e88c11c53906730cb68a649e10d1d3fabcb74f687fac1c",
+      "source": "ana",
+      "station_id": "ANA-87849000",
+      "ts_utc": 1796252400,
+      "value_milli": 27530,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "7ec718be9c2093df84c5edd5f80d14684123f531139e04d0d6ee19cfdf29b458",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796169600,
+      "value_milli": 95950,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "3b82d8125757531da0e513ece9af537bae449ee931181234fdc8bd49ff7264c9",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796173200,
+      "value_milli": 95950,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "7fb6b15d1d61d4aeda7fd02c08c2b28fb665690160d967e3f35b6479cf982dd9",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796176800,
+      "value_milli": 95950,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "8524f843c3f974878a52547a307b2189bcfa64bde4f2f6d276dc87060372ca51",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796180400,
+      "value_milli": 95960,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "f8e115761d593bcf8e09f0ec9be4d216c4ffa008f224b1526978f6e0c3531408",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796184000,
+      "value_milli": 95960,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "0872619c5a602bab9a8a5afecab12ecc6a84885ef3a3451c0cef11c36ed81657",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796187600,
+      "value_milli": 95950,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "e9cbe2f83fe56f295033b26f2085e8c8bc12963de96fa1d0bd78416d45d1de4a",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796191200,
+      "value_milli": 95950,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87864950-regua",
+      "raw_payload_sha256": "269846d5dbb157506cc4258a8dbab36a72cff6b69954583e4ee7e4caa4238935",
+      "source": "ana",
+      "station_id": "ANA-87864950",
+      "ts_utc": 1796252400,
+      "value_milli": 96020,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "eacd9aa8bed3b76bdafb12d59add5555f4719f2583cb919103cd14de73ec0d35",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796169600,
+      "value_milli": 528,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "7d4b756d8c06ce90b88d77798e36c76dbdd40f1cb90f262f99d10bf081d39b33",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796173200,
+      "value_milli": 529,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "cfc055d8c1b974dd24a7e84f015916bc17086bd629065c8a442d4e9eb493ce24",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796176800,
+      "value_milli": 520,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "2f9552a11230b1c653014f1292bcaf6e6d95c0b50b39a783284bc7b919730b05",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796180400,
+      "value_milli": 524,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "286443b76a966bef9533c05049b3c92ab3749c109ef6db4acb81a5eae5553bbb",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796184000,
+      "value_milli": 451,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "eab116ecd643015e23a135a1bd008c823846a6b570b4a856c0abc14d6dbdfdc0",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796187600,
+      "value_milli": 465,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "4392d0a9640afe924cc3f9e31c6ad7a66965a6d3905740504657a27cb97841ce",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796191200,
+      "value_milli": 451,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "f5480ef76c4293e6d13327db659228c199619f9e5d87d25e22ed062955903892",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796194800,
+      "value_milli": 431,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "8c451aca34aa1d8b9c2a3da0d20210c52f05eda50c32b2d80ce12c7991ebad94",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796198400,
+      "value_milli": 451,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "21cb6dca6b760c44bf11b9b2cfd45249b0ec47ebef22bffafce5c3116cee222d",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796202000,
+      "value_milli": 447,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "fc0cde5a059544665e66a3204d2c7aa1f1f9eee4cf05a70bcee3560c4e2a2a4d",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796205600,
+      "value_milli": 447,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "28a86377cf111887a0e1226cee4ef90a6d6808aee9be27c99bcf51b7a69024ba",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796209200,
+      "value_milli": 461,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "4641eeea60fad85a14cf5fe832313a95705b4bf94e063019fafe6fe49c8010f7",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796212800,
+      "value_milli": 470,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "38e1d15e9f117847cbadd8296507ecac864ebd6457714e91ffbfcbe901846447",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796216400,
+      "value_milli": 502,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "ad1c00ed2caab7a5bad2ee2b83ed17c357af0309c86d29119ca6a5d80601c217",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796220000,
+      "value_milli": 515,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "680813c9885962ce04904b3abdbca56595d7676b80441406b96fe1d888a3006a",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796223600,
+      "value_milli": 526,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "b0014585e4a9cbebcad1212592069fcf4e13f3b63e51f95577a925774acaa3c6",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796227200,
+      "value_milli": 529,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "70862b69cfa457870417ce6b8a1397b462ccc6f0c7d517c7feb5e8e7ad1bd35a",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796230800,
+      "value_milli": 526,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "51414b99f5f43411b310f5b10b3850c70895f5c1be5159cabd698184e7cf9673",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796234400,
+      "value_milli": 529,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "24854dbfe7b885ed43b0922c82af630f9bc2c98faed0c1b6665202dbcd3aefc0",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796238000,
+      "value_milli": 527,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "abdad4eaab0c4cc4cef921f06d5a266a7f248e952e4d732641f67aa8a8a41dff",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796241600,
+      "value_milli": 529,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "4b6fe8aec0bb360e17dce6843ae9f0cc9dd01a122046a320559fed745f779321",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796245200,
+      "value_milli": 535,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "97a590cf2362cd7f37d80f02acc9259dbc98a0f537d30ce7f6427d41c30b9b42",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796248800,
+      "value_milli": 535,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905000-regua",
+      "raw_payload_sha256": "2b38267775efb3f1e4d13a27b44683a3ec737971ac86330c40f12a9833b67a00",
+      "source": "ana",
+      "station_id": "ANA-87905000",
+      "ts_utc": 1796252400,
+      "value_milli": 524,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "b5737835066b1442767e125847e52de45c0f4f2a17072bec62c18e53f4f30f0d",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796169600,
+      "value_milli": 15210,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "962564fb78e57386c16738b76e29ddbb27e9186133631b7a45b8bad5c7286513",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796173200,
+      "value_milli": 15230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "86ca528532549a721f4ec980d8c2478945e21f93f3e8caa856e9236902a876a4",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796176800,
+      "value_milli": 15220,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "9551ec643c7f9f799fa585970cce9120842762f264b0bab07b72d40e7744d27a",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796180400,
+      "value_milli": 15230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "4722687c28f51db92a23a36e89a55cfd77552b5aeaf73aa1b37697e73a9ae3c9",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796184000,
+      "value_milli": 15190,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "054e5ddcbd9dd7bdc54da78b1460273e5d970ccd91f7c6e5ca7d2541cf54f1a0",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796187600,
+      "value_milli": 15210,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "261de944bb6d5eaca7c26ad966f14af4f094afe9d2f5050ed0fa87877649e462",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796191200,
+      "value_milli": 15210,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87905010-regua",
+      "raw_payload_sha256": "eb1b8fe6b91023f86e1ce1ccca01acd1291218f479aefdf2c932e97e86c4df5f",
+      "source": "ana",
+      "station_id": "ANA-87905010",
+      "ts_utc": 1796252400,
+      "value_milli": 15230,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920500-regua",
+      "raw_payload_sha256": "546c68b2e1e7a15763292ece6af77571b516a3c04d81af5ea7387e70bac22dbb",
+      "source": "ana",
+      "station_id": "ANA-87920500",
+      "ts_utc": 1796169600,
+      "value_milli": 1910,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920500-regua",
+      "raw_payload_sha256": "970efb44290a92ec42f83ac7ed52797101730071a2614754768904bd95f58a8a",
+      "source": "ana",
+      "station_id": "ANA-87920500",
+      "ts_utc": 1796173200,
+      "value_milli": 1920,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920500-regua",
+      "raw_payload_sha256": "118d4bb2d2c30f0adf9a1ec32e8ba14abada37a1aba51e274681f4733c6c7e76",
+      "source": "ana",
+      "station_id": "ANA-87920500",
+      "ts_utc": 1796176800,
+      "value_milli": 1930,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "2cb4c2c7b2c89e1676825797cc2630533cb31b705fc15bbcb3404a048bc09056",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796169600,
+      "value_milli": 35400,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "190a5d523c739c9872613b0f8601d3fc747bb89540492fd7406f4354791dc24f",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796173200,
+      "value_milli": 35410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "1e8e9676cda551adf24f0e350cb18b253cc6c0e3893930f8f9e0a409d25a5860",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796176800,
+      "value_milli": 35420,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "88fa8fafcd1fe8bce85e2cee0056bd5e0f2c936197cfd0f7861425b777a7cd8e",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796180400,
+      "value_milli": 35440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "41bc741bc46b02a6420b5f6f8ae80ed6b0d37de618721d8ad63d1505aab3623c",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796184000,
+      "value_milli": 35440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "d20e6e91f80dcf232e3b6f73fe58535be9919295945b3cf017e16c395c749021",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796187600,
+      "value_milli": 35450,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "84e3a01bb97f9a26b1208c3f5df4e2246fe0182d260cdceae2ad45de9830e42e",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796191200,
+      "value_milli": 35450,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920600-regua",
+      "raw_payload_sha256": "ab43f2105e21a0521c8317f4ba5a34fe2f8e659ecc07dce548d14c9f78a1a36d",
+      "source": "ana",
+      "station_id": "ANA-87920600",
+      "ts_utc": 1796252400,
+      "value_milli": 35410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "a3778fe151cfca23bd56c9b53659cfe93341d3672530a567902228a23f2297a0",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796169600,
+      "value_milli": 530,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "6400d495f158c4db0f4cc496bb50e7373c041b74230040250682b3e725c2adb8",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796173200,
+      "value_milli": 600,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "f3525a2c0f1cac8993570b14e4c20382b5c1369ed6442a815403333a590f06fa",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796176800,
+      "value_milli": 400,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "326921931a95e38d0f199d5fc61776cb7df97092fc4605b48a5d7cdef309f9bb",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796180400,
+      "value_milli": 520,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "6b8197ee9ec4613eb481e06fa422e9ed08f5d6c9559e15fecb9667e45e988453",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796184000,
+      "value_milli": 630,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "ada56fde451cd160550c4c14890b8e8bd52cfe2f5ecfbd6777cf4f6054ae541f",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796187600,
+      "value_milli": 430,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "e316a1ffefb09e606440e69484815e8aa7c9797689307320674c6cff9d7d9438",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796191200,
+      "value_milli": 370,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87920990-regua",
+      "raw_payload_sha256": "32ff7cb9fa255600838dd4646b9f34cb4582654326ac94fede4c76a7b39859e9",
+      "source": "ana",
+      "station_id": "ANA-87920990",
+      "ts_utc": 1796252400,
+      "value_milli": 100,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "694224d280c667803069208a18bd5f373ffcc68aedd2d29fafc01f3c0cd7c6cf",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796169600,
+      "value_milli": 14490,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "1fc72c6c89076cdbcbfb1fb0cc9a7d6816e327a4448593a750ac0c4308d46b8d",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796173200,
+      "value_milli": 14490,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "268472e377853d8126bc8ed3c550aa50bf5666cc8de469d9ddc31037f87ccddc",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796176800,
+      "value_milli": 14500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "2b4a8c4c952a6ab7fc21f46108403af18ae511c4b612f881553c9d12b28c8beb",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796180400,
+      "value_milli": 14500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "d509a6b2159597ba1ef21c2504e64505b8046be932b3bf140e28255e447960b0",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796184000,
+      "value_milli": 14500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "8435d3130d684b3e0e9435cf657e711bbfeebbc9b128b016e7029577d3ee6676",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796187600,
+      "value_milli": 14500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "c019ec6dac0c94d8f2e12fb8e46b79a8703858a837f6d58561329981d2cf21e4",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796191200,
+      "value_milli": 14500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87929995-regua",
+      "raw_payload_sha256": "272f6e674859e67c63e21a2e0e2af8583e98e984be7259201079a9658cf6db5a",
+      "source": "ana",
+      "station_id": "ANA-87929995",
+      "ts_utc": 1796252400,
+      "value_milli": 14580,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "ec3da1054d946095f84ed818b26b1bc2dc70e9e000cbd650d7fd180158df6693",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796169600,
+      "value_milli": 500,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "4bc85bf9b1dd961946b0d9318227ea28d891b86a01e5428efacf9be10421db29",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796173200,
+      "value_milli": 440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "aa402bfab717a999c368b298eb08cdc73604f273fe8c9fc06c62486402b5c07d",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796176800,
+      "value_milli": 440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "4148ac128a1346a695c5c413a14797407cd64d5cafa5b137b518c293241cdc73",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796180400,
+      "value_milli": 430,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "c55c75b6a4d258b1e31602a13201ece3498936668cd4515cbf8d0c965bf28f20",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796184000,
+      "value_milli": 460,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "fa96df3dbae1721032948e9999d5f43b156a169ab3558577154d47fce74c0c94",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796187600,
+      "value_milli": 410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "34a7704512e4201991d15ab7378b1d28cbc121d5bb51afd38e170d6227540544",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796191200,
+      "value_milli": 390,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87953000-regua",
+      "raw_payload_sha256": "8705dd95184f35d84a406f173b2d11abbd343e468f8b75c5191cc2b24cac7f1a",
+      "source": "ana",
+      "station_id": "ANA-87953000",
+      "ts_utc": 1796252400,
+      "value_milli": 400,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "3321febf6f1579d262f641a217df194999e29ea3085151514dc1148e10bc038c",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796169600,
+      "value_milli": 560,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "e01fc714bc416a6a6d96acc0232c2fe605e2301dd5e954e6fb81f25352233ea6",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796173200,
+      "value_milli": 530,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "75bcb9969cfa6b4c0352496b4dd4e04419562169bbbc7746bb86f9160511d338",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796176800,
+      "value_milli": 430,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "adced891bcf9785ce1483afaecee7c53a7415fc7f79cef1987a22e4b99b10b5b",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796180400,
+      "value_milli": 440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "839f0f8890b08eb3823c0a855e74b2ef645c333087bb49b3f52b3697ec896a05",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796184000,
+      "value_milli": 490,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "853431bd17cf0fb8459229e8248fd6bc648a894746a0f1ed7b989c8bdc238d1d",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796187600,
+      "value_milli": 560,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "e7e52a12e2a0dc08549b0f85e3ab18657a78dbf781994bbd96cb9eeb9c742d4c",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796191200,
+      "value_milli": 580,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-87979800-regua",
+      "raw_payload_sha256": "076ca247eddc8dd0645b71d43c3b4ec962ee4f60473fcb719afd91c7e7c2e919",
+      "source": "ana",
+      "station_id": "ANA-87979800",
+      "ts_utc": 1796252400,
+      "value_milli": 600,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "3ca0c075e7de7e435499e8482c1cb6f9f2f791315ac1e9ce7a85d47dadb1c416",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796169600,
+      "value_milli": 1380,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "0a3867319d48afa16d58af7050eb459f9634b45d4f7b9134032008f431bda93c",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796173200,
+      "value_milli": 1410,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "cf3a4bdc6d84da21ff8b3c60669ce058e72e29db058b17574968394f7df41ea3",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796176800,
+      "value_milli": 1510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "63947236c3d1bb9c780c9debde8ca26e59711bb4c7873c25106bd76cebcd80bf",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796180400,
+      "value_milli": 1510,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "4ffb436a6f6107c0ada46572f1220642378915873a8681b21baf33a41e58990c",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796184000,
+      "value_milli": 1430,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "6b40303742d801249d3dbbb6e54f3798a603dbf4524c92896959914e20bad9e3",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796187600,
+      "value_milli": 1440,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "e3f6e409c80110724249a989292ec6340b016a6ad5c4d669d3c35cb124be96ea",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796191200,
+      "value_milli": 1450,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88045010-regua",
+      "raw_payload_sha256": "c8c039d08762b4b762e2ae9c3c34bb39c355ec4fe82d8557b7150580884776e1",
+      "source": "ana",
+      "station_id": "ANA-88045010",
+      "ts_utc": 1796252400,
+      "value_milli": 600,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "a0d0b176672bdd8a9b0f7fc695a1f2390dce588d1bbcd664bdd1587b46c88228",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796169600,
+      "value_milli": 990,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "be38556a3adc3870a2ae41f12812b756ef864533d8ca39a18dd63a1310d557cf",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796173200,
+      "value_milli": 990,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "b4e1586cbb1b9ed8d2883c0adb49653cbc1beccb8ae9d8b5837c697db3183f32",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796176800,
+      "value_milli": 1000,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "e47595baa3e75517e0a0938655059c281ee14a3d0afd1cbc7ea0f7405538c34b",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796180400,
+      "value_milli": 1000,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "ad2cf64f10cb343fa1bc6afb67a6260748a89949bc215cc2b3a6f48693bbf513",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796184000,
+      "value_milli": 1010,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "0b6734a61d3d2556ec71dade7e0aaf83713275ddde1df50ccc60e16e2546887f",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796187600,
+      "value_milli": 1010,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "4bef7139edc6a5b74a5175c70782512e770073d53cec3753e557811055c11a85",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796191200,
+      "value_milli": 1020,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "c6f32974ccd709766f4a2903c61e5b2c700387a0df8c0dc806915e16d085cccd",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796194800,
+      "value_milli": 1020,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "7e12700bbb29a44ec2cfde81a71c9fd7ac0ece208af492802d0b74ffcfedd820",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796198400,
+      "value_milli": 1030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "6f2622b3a2c28b746a101746b5aa7c171935397449e39fc6b630939689588271",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796202000,
+      "value_milli": 1030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "3f221fcce7f7589e3495c1fa6953b5c391c64b16d90a660fe73d00a8a8addbc3",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796205600,
+      "value_milli": 1030,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "2020f97b9f1118c9d1f37315628d1a5900247d37c7e6af1ef0d1a711fdf7086b",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796209200,
+      "value_milli": 1040,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "c4e6c2e5d2db49e08f599e916e3e7cb4a558b3ba4cfb7c5bbfa890b4d3a74878",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796212800,
+      "value_milli": 1040,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "72eedae0c510a06d33aab814b90e9d44cbb729e193370a94a9d4607f1ba6d6b3",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796216400,
+      "value_milli": 1040,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "3860b4d06687b5eabc80ab80b564f024a91faff5c04cb8460a05d8efccac75eb",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796220000,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "a9baac3087b70b0bc6f9fd824c902c1277e68a7b4b33163e8788825216dd64d0",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796223600,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "30d0ebf24930d29c7a57c7e71c652d3b64befeb340425e5d08c85b43a4ab10f9",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796227200,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "be44c2b22b57df672e63f38c56c734be57853c307e212a22ce94657b9e1ee64f",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796230800,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "a09abf6fdab24a208df2bc12015c1bc51d0a8c45d04fc5d82f0123222b42e86c",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796234400,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "1f1ed2fb59235b73d03deafeeff09629527387263479f9e9818882c15ad53ce2",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796238000,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "f9c9356cf02effc7ed4718d2efc0c76187e6868a208db676a01e04d439ace72d",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796241600,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "5c6d154bda1d9cec62aed1b68ef97b27f6e456f93d16a50f572ebeba0f05b329",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796245200,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "adeddecd9702e2a4c1519c33f51ab5fbc5c30d0df819308d21e40346d796bcad",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796248800,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88260000-regua",
+      "raw_payload_sha256": "802f4826bd1d6edd7d497befa12d09916741e8dbcc25abc4738f887d07fdddaf",
+      "source": "ana",
+      "station_id": "ANA-88260000",
+      "ts_utc": 1796252400,
+      "value_milli": 1050,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "f296b3caba7ec5c599220c2fa38c745ae6ee80b82bb7e77f61af53f3f015868c",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796169600,
+      "value_milli": 1850,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "5d6d1b915f6fca87155aca737acd880429c5b341d6b7f685edd43248c2272b09",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796173200,
+      "value_milli": 1810,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "e514ae8ff9b4c8eb405f543350fa529bbb08ae21e564dec345b1aa03d3da7a22",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796176800,
+      "value_milli": 1790,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "dfd282522530a5ad25a0c667b51fb12108e07f1cde9329b2157e8dd8e6ced25d",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796180400,
+      "value_milli": 1760,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "cdb9b27dd2b0674369d60c32940a1d481ed7425cd4caeb9eee6b73f0b9886176",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796184000,
+      "value_milli": 1730,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "00ba55ab1e1383374d10acf6e6c97c9e0363d0f9fee942cc254eba9690b89842",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796187600,
+      "value_milli": 1690,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "a4daf8a70376d35494fdf94232b66b9411e54965de6a02d9e52c72d78fbb6e13",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796191200,
+      "value_milli": 1680,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": "ANA-88300040-regua",
+      "raw_payload_sha256": "e50bdb47f2612ce327ffd608cb90b4a9ebf9f635682b61c95a7f0a9ddd9c5a77",
+      "source": "ana",
+      "station_id": "ANA-88300040",
+      "ts_utc": 1796252400,
+      "value_milli": 1880,
+      "variable": "river_stage"
+    },
+    {
+      "datum_id": null,
+      "raw_payload_sha256": "a7cc7e2ddbd9d840861a020e36e4a51ee44ca682f05066b9e615411330b5419d",
+      "source": "open_meteo_glofas",
+      "station_id": "GLOFAS-MAQUINE",
+      "ts_utc": 1796169600,
+      "value_milli": 5250,
+      "variable": "river_discharge"
+    }
+  ],
+  "stream": "litoranea"
+}
