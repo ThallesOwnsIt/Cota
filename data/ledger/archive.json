@@ -3611,6 +3611,26 @@
    "sha256": "196ad521e728b8c2cd4db94cb2713a8308c4d21e69f31fe207de68df3ea1125b",
    "id": "nyPxwENvxqlRh7qIp6Gb7d1opm1IG3I7JO7SRE1xhX4",
    "bytes": 3956
+  },
+  "data/ledger-v3/checkpoints/000968.json": {
+   "sha256": "d7ce9381a26d7e6e59867a5079a4e17bf34fef83c07499a35f339a8c45d2eae2",
+   "id": "-WZFtjb-osxwsbOrJem42HsQavRZM_oeSx8bspNnxqA",
+   "bytes": 481
+  },
+  "data/ledger-v3/checkpoints/000968.json.ots": {
+   "sha256": "2d964acbf2ea3ca3e657a0ee48373723574c520afe1115265deadb7c0ad2ae10",
+   "id": "iKNDfMuDSr3kpIx0ILw9-j_Jc_FhNqTby8HzmCqqxHE",
+   "bytes": 767
+  },
+  "data/ledger-v3/public_alerts/283caa2f4e0e1251c4e2ab78d72402e731f35d88ea7b063fbc307a2de4d2a0b3.json": {
+   "sha256": "7ee562249bc3fc78d0d2811e5989d3c21fadcfc06c1fbc8a56d1157a1ef68623",
+   "id": "Te9aDLAfjfr2mC8Fij4ideWP6cFHzX9ZJU5l7tyzscs",
+   "bytes": 3148
+  },
+  "data/ledger-v3/public_alerts/e35e065ec9f438abdb9d491d165487e99721daabeb1c6fa8e7d3f43a469fe8a5.json": {
+   "sha256": "61e606cd2a8d3b19017e233787939f1b0ef38cf7c69a08bff46d616b069b93a8",
+   "id": "eo_eVRpQEEsBEsKO5ATVLFcxTj2oxEL55EZcyQejyGE",
+   "bytes": 43494
   }
  },
  "records": [
@@ -3832,7 +3852,7 @@
    "bytes": 699
   }
  ],
- "bytes": 5971034,
+ "bytes": 6019659,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
@@ -4234,6 +4254,13 @@
     "sha256": "9c160d38d5ab0206833c64f94992fbc30b1fefae960a1ca8c7a133ec804115e9",
     "id": "LhtT4izCSndYfegbQOZkT9L8DiDmPCcgtEFIiwgf6I0",
     "bytes": 432
+   },
+   {
+    "from": 733,
+    "to": 734,
+    "sha256": "b7f589a13f51fcb97f9b5003c101713414bd2bf5986976dd78bfdfe73d123fde",
+    "id": "uHJ55sqtEH2j5u0-ujG0jA4VwcCLljOqKY0UzHjn8Xw",
+    "bytes": 735
    }
   ]
  }
