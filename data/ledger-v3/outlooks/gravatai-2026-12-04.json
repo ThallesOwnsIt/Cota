@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1796428800,\"models\":{\"ecmwf_ifs025\":{\"cachoeirinha\":[0,95,14,1,61],\"glorinha\":[0,96,18,0,55],\"gravatai\":[0,95,14,1,61],\"santo-antonio-da-patrulha\":[0,102,38,2,32]},\"gfs_global\":{\"cachoeirinha\":[0,20,24,0,311],\"glorinha\":[0,31,36,0,241],\"gravatai\":[0,19,22,0,297],\"santo-antonio-da-patrulha\":[0,30,51,0,202]},\"icon_global\":{\"cachoeirinha\":[0,38,40,0,90],\"glorinha\":[0,10,96,0,47],\"gravatai\":[0,21,61,0,53],\"santo-antonio-da-patrulha\":[0,1,281,0,24]}},\"region\":\"gravatai\",\"rule_sha256\":\"715013b7e52d54b3dd74e44d49794039c7381042c4291a52be0fd4883d553276\",\"run\":\"2026-12-04T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-05\",\"2026-12-09\"]}",
+  "content_sha256": "17aefbd04150611b5864052967ab89c15581b4245ad4d4cc1ff933ae7fb89b15",
+  "index": 981,
+  "issued_at": 1796428800,
+  "region": "gravatai"
+}
