@@ -3698,9 +3698,9 @@
    "bytes": 483
   },
   "data/ledger-v3/checkpoints/000982.json.ots": {
-   "sha256": "1c4b8ea903b210e12beb09a4e61bc8d484d878986727fd55749524ae205dc32c",
-   "id": "6wduZEj9AXt8t_McgAVAQUHA70XI1NpEFE8D4JFEvio",
-   "bytes": 895
+   "sha256": "92818b28f06b29fe8edda51bcfdaae4f86606bf5b45bf23bc90148459bca1a92",
+   "id": "iQ_brGIcBQlcOQh4MTL3C_tm_x2u0cMoJgVJPZbT7fA",
+   "bytes": 1916
   },
   "data/ledger-v3/forecasts/2026-12-04.json": {
    "sha256": "10b715d9558135cf58e300dd09c4eb4d7e0b8573e14adddebf944965af58ed37",
@@ -3713,9 +3713,9 @@
    "bytes": 484
   },
   "data/ledger-v3/checkpoints/000984.json.ots": {
-   "sha256": "157874f250b183f39070df532da9bd9601c99100b899547c16f9598ecfb49afc",
-   "id": "Y9PY8PUIkmYzK_3mOOVJwh5IbCPlAUmd09CEFcz5eQI",
-   "bytes": 853
+   "sha256": "80b3078d6e41802072805faffda916f846bf1911e196d4526563598c14bf74bb",
+   "id": "WiCFcCWj6a4Mj4UHeD8_WmGYYlPlzGXQPjhUzOzuwGs",
+   "bytes": 1875
   }
  },
  "records": [
@@ -3937,7 +3937,7 @@
    "bytes": 699
   }
  ],
- "bytes": 6079639,
+ "bytes": 6083430,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
