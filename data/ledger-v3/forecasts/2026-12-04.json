@@ -1,0 +1,117 @@
+{
+  "based_on_batch_id": 17,
+  "based_on_root": "0521073a092d9e59cb8fd73d275bd7a5d58eeafc6d419b5e592bc7bce07fadb3",
+  "features": [
+    {
+      "name": "q0",
+      "value_milli": 1944360
+    },
+    {
+      "name": "lq0",
+      "value_milli": 7573
+    },
+    {
+      "name": "dlq1",
+      "value_milli": -48
+    },
+    {
+      "name": "dlq2",
+      "value_milli": -117
+    },
+    {
+      "name": "up_jacui_rel",
+      "value_milli": -115
+    },
+    {
+      "name": "up_taquari_rel",
+      "value_milli": -970
+    },
+    {
+      "name": "up_cai_rel",
+      "value_milli": -2664
+    },
+    {
+      "name": "up_sinos_rel",
+      "value_milli": -3297
+    },
+    {
+      "name": "up_gravatai_rel",
+      "value_milli": -5030
+    },
+    {
+      "name": "up_jacui_d1",
+      "value_milli": 23
+    },
+    {
+      "name": "up_taquari_d1",
+      "value_milli": 148
+    },
+    {
+      "name": "up_cai_d1",
+      "value_milli": 23
+    },
+    {
+      "name": "up_sinos_d1",
+      "value_milli": -61
+    },
+    {
+      "name": "up_gravatai_d1",
+      "value_milli": -280
+    },
+    {
+      "name": "rain0",
+      "value_milli": null
+    },
+    {
+      "name": "rain1",
+      "value_milli": null
+    },
+    {
+      "name": "rain3",
+      "value_milli": null
+    },
+    {
+      "name": "rain5",
+      "value_milli": null
+    },
+    {
+      "name": "rainmax0",
+      "value_milli": null
+    },
+    {
+      "name": "doy_sin",
+      "value_milli": -452
+    },
+    {
+      "name": "doy_cos",
+      "value_milli": 892
+    }
+  ],
+  "features_root": "fabb72b6af5f78e73bcf8038f78fa1e71ca9c159d8c386a6a4fab02f594eedf2",
+  "forecasts": [
+    {
+      "horizon_hours": 24,
+      "p10": 1865767,
+      "p50": 1932352,
+      "p90": 2040209,
+      "target_day": "2026-12-05",
+      "target_ts": 1796428800
+    },
+    {
+      "horizon_hours": 48,
+      "p10": 1625195,
+      "p50": 1766327,
+      "p90": 2224841,
+      "target_day": "2026-12-06",
+      "target_ts": 1796515200
+    }
+  ],
+  "indexes": [
+    982,
+    983
+  ],
+  "issue_day": "2026-12-04",
+  "issued_at": 1796428800,
+  "model_sha256": "4e16a4b4e3a3bf3b5ac94317a15064fe12d029d5cc6557410182a7b3b42a792e",
+  "station_id": "GLOFAS-GUAIBA"
+}
