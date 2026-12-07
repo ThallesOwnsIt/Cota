@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1796601600,\"models\":{\"ecmwf_ifs025\":{\"canela\":[161,9,132,109,347],\"feliz\":[172,6,159,127,290],\"montenegro\":[45,2,116,80,266],\"nova-petropolis\":[211,2,169,119,272],\"sao-francisco-de-paula\":[165,14,170,102,235]},\"gfs_global\":{\"canela\":[96,0,227,161,135],\"feliz\":[78,2,348,142,115],\"montenegro\":[68,3,304,166,19],\"nova-petropolis\":[63,0,215,161,125],\"sao-francisco-de-paula\":[101,0,204,130,132]},\"icon_global\":{\"canela\":[258,8,305,11,223],\"feliz\":[301,0,398,1,307],\"montenegro\":[978,0,458,3,367],\"nova-petropolis\":[368,1,267,5,292],\"sao-francisco-de-paula\":[332,0,281,17,221]}},\"region\":\"cai\",\"rule_sha256\":\"f6d5b344a183c5be024d357b7acdff4fc9608accd9b83fb42d08c8350ab44fa7\",\"run\":\"2026-12-06T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-07\",\"2026-12-11\"]}",
+  "content_sha256": "6f7b4241c8b8274e1c8ae6cf36abf268d8ff28cc84b89bfe61ca18ad6f3500fd",
+  "index": 1006,
+  "issued_at": 1796601600,
+  "region": "cai"
+}
