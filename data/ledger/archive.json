@@ -3826,6 +3826,16 @@
    "sha256": "dc90ee8aff99ad7b0dd1829091254e9c9998f110a56f9e15a36f8b1db3b280dc",
    "id": "waA8NFMU3VN6fjPASo-x50qBid4X5Qb4q-H2anb1Prc",
    "bytes": 1739
+  },
+  "data/ledger-v3/batches/litoranea-00019.json": {
+   "sha256": "7c65ade9807e4673add37faa9305a5ab0cf4bf3a1e461251d6b94c5186845dcb",
+   "id": "UlcUJzGfRW3Ga8NuprDiYAVkwDSQ9lxvKGsTvvHo_ig",
+   "bytes": 39049
+  },
+  "data/ledger-v3/outlooks/maquine-2026-12-06.json": {
+   "sha256": "482a706f1e6bd7448e44e878b76d0ecac4a55fd731f48fadd62228ddd800f782",
+   "id": "h07amnh2wZhi_IjG458AXF7XnPt4sOKPG6JYre_dc2I",
+   "bytes": 389
   }
  },
  "records": [
@@ -4047,7 +4057,7 @@
    "bytes": 699
   }
  ],
- "bytes": 6268011,
+ "bytes": 6308249,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
@@ -4498,6 +4508,13 @@
     "sha256": "d1325201e82dc94ae4fabc1b4cbaa7a9481e97da87b6077352e247e328f0c3df",
     "id": "0eLN5SrKqfhVVGTHnQDoBudMM4nCrP9BAqF9I_Ykb1A",
     "bytes": 435
+   },
+   {
+    "from": 766,
+    "to": 767,
+    "sha256": "fce3addbbf90b0c35bb3b3d36a9bf67e16ce8e877216ebf1b18ede28fe5746ef",
+    "id": "f_vJHs80C0I9pySOkwicr0ajyG9cI4c8I0kxBmEqk2c",
+    "bytes": 800
    }
   ]
  }
