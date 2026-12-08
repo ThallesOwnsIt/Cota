@@ -3941,6 +3941,56 @@
    "sha256": "e5f0b8625fbf5b67edac0b0e7755f51587aa87ac76f6a69930f403ac882e2957",
    "id": "_R18c2XUTjvCwQ-GmYD14tQ8iT8TL9yXOdGNHso05kg",
    "bytes": 1909
+  },
+  "data/ledger-v3/batches/litoranea-00020.json": {
+   "sha256": "35e8aa62db7495217662a9af8caf846b21fae0fec7664c6df95679b9fa74154c",
+   "id": "vJ3dcNS4EchVjlvZWI_JVGWr68oAmVg8bD71yqjkA6U",
+   "bytes": 39258
+  },
+  "data/ledger-v3/external_forecasts/glofas/2026-12-07.json": {
+   "sha256": "e1ab0108631c0e7ba7c70a1b132a39624ee89139d88c823c76c1c3ae52db8914",
+   "id": "tiLDUavJnpBJ8KRWjvtNtUAllrygM0uu1rXSDtYbXHE",
+   "bytes": 4397
+  },
+  "data/ledger-v3/outlooks/cai-2026-12-07.json": {
+   "sha256": "3bb8a484834a8eeb64b33759125d575abee2771dcfd1d6339e9de8536cf9afd5",
+   "id": "UNdQtcseCLrxSrhOB0tAjd6tSMSzrUIfrSHflQLMLrA",
+   "bytes": 516
+  },
+  "data/ledger-v3/outlooks/gravatai-2026-12-07.json": {
+   "sha256": "3e7fe5d6a85ba2c2759951bc92387cf34d7b481904045ce626b271648f115d5d",
+   "id": "Xe0udDMG9AwZOjs-6ICfVMWGfYTnBrhsbD1kNErdG6I",
+   "bytes": 457
+  },
+  "data/ledger-v3/outlooks/guaiba-2026-12-07.json": {
+   "sha256": "73be77def5c97c527aa8488b02b2d09d34d86834624d4de9e2cb9bb70420bfe0",
+   "id": "i8XB5ZcGPMNABNwwUU98nSXvcSokgGgIcsFxNGPPjM0",
+   "bytes": 491
+  },
+  "data/ledger-v3/outlooks/ibicui-2026-12-07.json": {
+   "sha256": "26315f0a50b110271024f90f60f889acd92e91f746b2a403179c29fe6d8647dd",
+   "id": "yVuI3w8FEJrRBtA1Y9VeNAqdrnObR-1gyTXslMUWsAk",
+   "bytes": 557
+  },
+  "data/ledger-v3/outlooks/jacui-2026-12-07.json": {
+   "sha256": "39df20a31eefc51f2bf5ff5780852ff0cac6d3a2b987252e36c3e777f3b43960",
+   "id": "gAu9syMRASIhXxSqipGk3yT5Jszk416gRSaoBx9G4QU",
+   "bytes": 579
+  },
+  "data/ledger-v3/outlooks/maquine-2026-12-07.json": {
+   "sha256": "ddbcd3fddf1d63caf7b51be3b6ccf56b148484db9cb43ed8245b87c4bed9d928",
+   "id": "I_nuKvfQpo_jNPan3aLRgE5N3NFHe8gNPeqzOYjoOQE",
+   "bytes": 386
+  },
+  "data/ledger-v3/outlooks/sinos-2026-12-07.json": {
+   "sha256": "4718e4e4e88332dc9e994b4ce99d69a1c980315af9fcd5a2f00e2e7785df4fb5",
+   "id": "ibFpfUlytzvynBLPQzY8hEPEKHo24ZalzVE5f581Elg",
+   "bytes": 484
+  },
+  "data/ledger-v3/outlooks/taquari-2026-12-07.json": {
+   "sha256": "3bed5ed3c3aad8dd1a745ec82f188dc5cc05dd7f4b20ccf272ba461dfc43027e",
+   "id": "90p95BVZG6Vs33xYkrg8MCoBOXcFIKXkGyJCG2JFigo",
+   "bytes": 587
   }
  },
  "records": [
@@ -4162,7 +4212,7 @@
    "bytes": 699
   }
  ],
- "bytes": 6399617,
+ "bytes": 6451337,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
@@ -4648,6 +4698,13 @@
     "sha256": "aa3428f624a09dd99abb63915ae5ab9c901b4f292e133ff694ecf9dd1d2414e1",
     "id": "wtoN9zYGdGnuyzvYmfTYVaYfkUVod__-QFAA7Gk_OPI",
     "bytes": 432
+   },
+   {
+    "from": 782,
+    "to": 793,
+    "sha256": "2eb5292206da2a76302bd2acbd471d6135cbf4ed0d22eacdabe0b2f5a4100d2f",
+    "id": "rhdxhXFq5GqnEr94EI96dQGMHNQY3cBZloSwv9yFA5Y",
+    "bytes": 4008
    }
   ]
  }
