@@ -4458,9 +4458,9 @@
    "bytes": 485
   },
   "data/ledger-v3/checkpoints/001105.json.ots": {
-   "sha256": "9e88249baee8a18eece0a9564ea472d1648b80c995c820dccbc87aebf1404e82",
-   "id": "Wbt3TY5YWdlW-Ux4VLTU51wD_DboJjATEkQx3ZVEMwI",
-   "bytes": 663
+   "sha256": "3ba317611537bc701c13b7ef49b4befd9fabf6d2f966b388b6c295547634044b",
+   "id": "rNt8evY1uGP2gs47h-uvOR-wxLRZD1A0IFNed5lcvCg",
+   "bytes": 1669
   },
   "data/ledger-v3/forecasts/2026-12-11.json": {
    "sha256": "c55b85e03eb078cbfb96229d0282a9856d242a6c7c2751cbe2cf7aecda2b7a97",
@@ -4697,7 +4697,7 @@
    "bytes": 699
   }
  ],
- "bytes": 7190171,
+ "bytes": 7191840,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
