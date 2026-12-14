@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1797206400,\"models\":{\"ecmwf_ifs025\":{\"canela\":[230,58,6,0,4],\"feliz\":[230,32,8,0,4],\"montenegro\":[297,111,11,0,5],\"nova-petropolis\":[304,74,14,0,0],\"sao-francisco-de-paula\":[249,88,14,0,7]},\"gfs_global\":{\"canela\":[421,44,5,0,0],\"feliz\":[433,46,2,0,0],\"montenegro\":[460,31,1,0,0],\"nova-petropolis\":[356,52,4,0,0],\"sao-francisco-de-paula\":[441,64,16,0,0]}},\"region\":\"cai\",\"rule_sha256\":\"f6d5b344a183c5be024d357b7acdff4fc9608accd9b83fb42d08c8350ab44fa7\",\"run\":\"2026-12-13T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-14\",\"2026-12-18\"]}",
+  "content_sha256": "06cdedc5792305a11ff4759868aa02a0409973987b3513787107e88508a379b9",
+  "index": 1132,
+  "issued_at": 1797206400,
+  "region": "cai"
+}
