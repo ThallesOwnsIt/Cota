@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1797465600,\"models\":{\"ecmwf_ifs025\":{\"bento-goncalves\":[0,4,175,44,93],\"bom-jesus\":[0,4,103,78,91],\"encantado\":[0,3,178,80,97],\"lajeado\":[1,1,129,79,205],\"nova-prata\":[0,4,218,69,37],\"soledade\":[0,16,113,55,48],\"vacaria\":[0,6,158,98,67]},\"gfs_global\":{\"bento-goncalves\":[0,32,141,8,55],\"bom-jesus\":[0,1,347,43,58],\"encantado\":[0,120,248,1,54],\"lajeado\":[0,107,143,0,32],\"nova-prata\":[0,72,184,45,69],\"soledade\":[0,446,117,38,44],\"vacaria\":[0,2,297,38,47]},\"icon_global\":{\"bento-goncalves\":[0,0,166,13,0],\"bom-jesus\":[0,0,331,28,0],\"encantado\":[0,1,115,3,0],\"lajeado\":[0,1,97,2,0],\"nova-prata\":[0,0,174,21,0],\"soledade\":[0,18,303,9,0],\"vacaria\":[0,0,291,9,0]}},\"region\":\"taquari\",\"rule_sha256\":\"d4d5c16154e687cbaff5bbbdea70f7f2961335d54f99f6786986dd8c12083494\",\"run\":\"2026-12-16T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-17\",\"2026-12-21\"]}",
+  "content_sha256": "f92e0d9002c27cbf6ec9de38e5176a2716f1df05d95f568c4563fda24c1f93a3",
+  "index": 1186,
+  "issued_at": 1797465600,
+  "region": "taquari"
+}
