@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1797638400,\"models\":{\"ecmwf_ifs025\":{\"cachoeira-do-sul\":[358,129,2,41,316],\"espumoso\":[299,270,4,116,187],\"julio-de-castilhos\":[244,279,1,82,262],\"rio-pardo\":[223,114,9,47,235],\"santa-cruz-do-sul\":[132,98,4,49,151],\"santa-maria\":[424,141,2,75,149],\"sobradinho\":[262,197,3,63,188]},\"gfs_global\":{\"cachoeira-do-sul\":[194,43,4,667,252],\"espumoso\":[286,82,6,72,104],\"julio-de-castilhos\":[428,28,0,166,123],\"rio-pardo\":[69,51,4,368,162],\"santa-cruz-do-sul\":[151,75,1,208,171],\"santa-maria\":[192,59,0,485,437],\"sobradinho\":[340,51,8,175,100]},\"icon_global\":{\"cachoeira-do-sul\":[195,0,0,9,232],\"espumoso\":[321,8,0,0,35],\"julio-de-castilhos\":[322,3,0,6,138],\"rio-pardo\":[252,0,0,0,259],\"santa-cruz-do-sul\":[281,0,0,0,324],\"santa-maria\":[151,0,0,1,270],\"sobradinho\":[147,11,0,5,351]}},\"region\":\"jacui\",\"rule_sha256\":\"f012ea9fef7dbc39989d1df555b4ea65e9f82554dc3c743b823d441591143949\",\"run\":\"2026-12-18T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-19\",\"2026-12-23\"]}",
+  "content_sha256": "d5c2833faf45d36211b5308631462f6c261989b2efa82c5d28a4c62280f7772f",
+  "index": 1216,
+  "issued_at": 1797638400,
+  "region": "jacui"
+}
