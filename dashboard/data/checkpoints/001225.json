@@ -1,0 +1,22 @@
+{
+  "size": 1225,
+  "root": "8507595b9324f4a41ea336a6a45080bdb88cabbe8176913b006bf59dbf2aae08",
+  "prev": "891f4a3366ade155556b8750e3990e34cbbd6dbd6c5ba681b9a9d8f2b7be7440",
+  "epoch": 0,
+  "signed_at": 1797638400,
+  "checkpoint": "04000000636f7461c9040000000000008507595b9324f4a41ea336a6a45080bdb88cabbe8176913b006bf59dbf2aae08891f4a3366ade155556b8750e3990e34cbbd6dbd6c5ba681b9a9d8f2b7be74400000000000c9256b00000000",
+  "signatures": [
+    {
+      "member": 0,
+      "signature": "9d1aeb3ca95d6d6e17a781dfa99f072935fcb0e4ccc659a695f2632fee8cc96e2d12cb439f69cb026ad0b72f0ddf40f4b039ee1e0209ad49b694a11bbb9da40c"
+    },
+    {
+      "member": 1,
+      "signature": "cac874080ff1fcbd7352dde7b2bc7436f317a2394df6ab71e4cf7b3f6eb89ec53bb830ce66e0457494c16609b210b929c59906b49eb17fe0419c46d24da0730a"
+    },
+    {
+      "member": 2,
+      "signature": "6c13b861b584bc8b5bddb6588cdf54f56548a5f2b1cf0fb9601f2f95f5735879eedda13bc5f9f4c9295a93e8610f5f954f03920e0533db11d6f5c61e8c0c140e"
+    }
+  ]
+}

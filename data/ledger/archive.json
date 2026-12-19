@@ -5221,6 +5221,16 @@
    "sha256": "3e39aca057be8d5089087a29b7247a6452e17287e5bd68108052eb564c7fd13c",
    "id": "vcVv0ZWjNUXZ2Z00plapFft2M2sSeA4G-BX143trO2s",
    "bytes": 601
+  },
+  "data/ledger-v3/checkpoints/001225.json": {
+   "sha256": "234e1c91532b24caabbb79992b46059db947484e26dd813d34960d8474c1389a",
+   "id": "hI0oKRA2kJUEbzT5S55363yrk-nKxMotWH0sZ8kZqaY",
+   "bytes": 481
+  },
+  "data/ledger-v3/checkpoints/001225.json.ots": {
+   "sha256": "67ff3084feb6ab8ea39553ed9f86a043b7312a5ba1d001d91569c879b73fe3f7",
+   "id": "vm9HdRYABLRb3JOEHMytN8WV9JkkJsyrT_r24ESu0fo",
+   "bytes": 926
   }
  },
  "records": [
@@ -5442,7 +5452,7 @@
    "bytes": 699
   }
  ],
- "bytes": 8123283,
+ "bytes": 8124690,
  "signer": "7kw7om2uMrnSaJBZXriH6TAVpQrsN7Eoq7dtsqgb6Lww",
  "chunks": {
   "data/ledger-v3/entries.jsonl": [
