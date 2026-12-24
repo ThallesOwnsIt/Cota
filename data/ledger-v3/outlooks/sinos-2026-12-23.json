@@ -1,0 +1,7 @@
+{
+  "content": "{\"issued_at\":1798070400,\"models\":{\"ecmwf_ifs025\":{\"caraa\":[39,67,156,4,77],\"gramado\":[67,82,123,20,159],\"novo-hamburgo\":[49,151,155,6,178],\"rolante\":[39,67,156,4,77],\"taquara\":[51,75,100,3,268]},\"gfs_global\":{\"caraa\":[43,10,62,0,14],\"gramado\":[32,3,52,1,23],\"novo-hamburgo\":[52,8,58,0,11],\"rolante\":[46,3,55,0,18],\"taquara\":[48,1,48,0,18]},\"icon_global\":{\"caraa\":[0,0,16,48,9],\"gramado\":[0,0,68,180,52],\"novo-hamburgo\":[0,0,21,40,23],\"rolante\":[0,0,37,85,11],\"taquara\":[0,0,34,102,18]}},\"region\":\"sinos\",\"rule_sha256\":\"3d5dda09a1896ad7f8c56c80519018604d3ac07084f0cabe99271cad445db690\",\"run\":\"2026-12-23T00:00Z\",\"unit\":\"0.1 mm/dia\",\"window\":[\"2026-12-24\",\"2026-12-28\"]}",
+  "content_sha256": "80f5183c557637e166d34f66bfd28bfb44ebd719ffe7501ad28b2103a66b6387",
+  "index": 1290,
+  "issued_at": 1798070400,
+  "region": "sinos"
+}
